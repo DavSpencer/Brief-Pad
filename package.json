@@ -1,0 +1,8 @@
+{
+  "name": "brief-pad",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Logo design prompt generator — Cloudflare Worker",
+  "main": "src/index.js"
+}
